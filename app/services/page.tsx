@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Services - Ambe Maa Interior Studio",
     description: "Explore our services — modular furniture, corporate interiors, custom designs.",
-    url: "https://yourdomain.com/services",
+    url: "https://www.ambemaainteriorstudio.com/services",
     images: ["/og-services.jpg"],
   },
 }

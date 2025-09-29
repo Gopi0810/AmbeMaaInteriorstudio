@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: "Ambe Maa Interior Studio - Home",
     description:
       "Modular furniture, Corporate interiors, Custom solutions. Transform your space with us.",
-    url: "https://yourdomain.com",
+    url: "https://www.ambemaainteriorstudio.com/",
     images: ["/og-image.jpg"],
   },
 }

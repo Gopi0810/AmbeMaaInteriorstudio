@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: "Ambe Maa Interior Studio - Transform Your Space",
     description:
       "We create modern, elegant, and functional interiors for homes and offices.",
-    url: "https://yourdomain.com",
+    url: "https://www.ambemaainteriorstudio.com/",
     siteName: "Ambe Maa Interior Studio",
     images: [
       {
@@ -77,21 +77,21 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               "@context": "https://schema.org",
               "@type": "HomeAndConstructionBusiness",
               name: "Ambe Maa Interior Studio",
-              url: "https://yourdomain.com",
-              logo: "https://yourdomain.com/logo.png",
-              telephone: "+91-XXXXXXXXXX",
+              url: "https://www.ambemaainteriorstudio.com/",
+              logo: "https://www.ambemaainteriorstudio.com/main-logo.png",
+              telephone: "+91-9945688349",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "Your Address",
-                addressLocality: "Your City",
-                addressRegion: "Your State",
-                postalCode: "123456",
+                streetAddress: "27/2 Ravi Shankar school kachamaranahalli varthur Hobli",
+                addressLocality: "Bengalore",
+                addressRegion: "Karnataka",
+                postalCode: "560087",
                 addressCountry: "IN",
               },
               priceRange: "₹₹",
               sameAs: [
                 "https://www.facebook.com/yourpage",
-                "https://www.instagram.com/yourpage",
+                "https://www.instagram.com/ambemaainteriorstudio",
               ],
             }),
           }}

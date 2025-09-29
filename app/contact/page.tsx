@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact - Ambe Maa Interior Studio",
     description: "Book a consultation or drop us a message.",
-    url: "https://yourdomain.com/contact",
+    url: "https://www.ambemaainteriorstudio.com/contact",
     images: ["/og-contact.jpg"],
   },
 }
