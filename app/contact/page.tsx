@@ -1,4 +1,4 @@
-import { ContactHeroSection } from "@/components/contact/contact-hero-section"
+import ContactHeroSection from "@/components/contact/contact-hero-section"
 import { ContactFormSection } from "@/components/contact/contact-form-section"
 import { ContactInfoSection } from "@/components/contact/contact-info-section"
 import { ContactMapSection } from "@/components/contact/contact-map-section"

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react"
 import { Phone, Mail, MapPin, MessageSquare } from "lucide-react"
 
-export default function ContactSection() {
+export default function ContactHeroSection() {
   const [isVisible, setIsVisible] = useState(false)
 
   useEffect(() => {
